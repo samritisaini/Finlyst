@@ -40,7 +40,7 @@ export function App() {
   const [filter, setFilter] = useState('');
   const [selectedCategory, setSelectedCategory] = useState<Category | ''>('');
   const [editingExpense, setEditingExpense] = useState<Expense | null>(null);
-  const [isDark, setIsDark] = useState(true);
+  const [isDark, setIsDark] = useState(false);
   const [activeTab, setActiveTab] = useState('list');
 
   useEffect(() => {
@@ -86,7 +86,8 @@ export function App() {
 
   return (
     <ThemeContext.Provider value={{ isDark, toggleTheme }}>
-      <div className={`min-h-screen ${isDark ? 'bg-slate-900 text-slate-100' : 'bg-slate-50 text-slate-900'} transition-all duration-500 p-6 md:p-8`}>
+<div className={`min-h-screen ${isDark ? 'bg-gray-900 text-white' : 'bg-white text-gray-900'} transition-all duration-500 p-6 md:p-8`}>
+
         <motion.header 
           initial={{ opacity: 0, y: -50 }}
           animate={{ opacity: 1, y: 0 }}

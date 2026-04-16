@@ -1,20 +1,14 @@
-# UI Redesign Progress - Natural/Effective Colors
+# Task Progress: Improve Theme/Font & Submit to GitHub
 
-- [x] 1. Update tailwind.config.js (colors)
-- [x] 2. Update src/index.css (card/button styles)  
-- [x] 3. Update src/App.tsx (layout/colors)
-- [x] 4. ExpenseForm.tsx
-- [ ] 5. ExpenseItem.tsx
-- [ ] 6. ExpenseList.tsx
-- [ ] 7. ExpenseSummary.tsx
-- [ ] 8. CategoryChart.tsx
-- [ ] 9. ThemeToggle.tsx
-- [ ] 10. npm run dev & test
-
-- [ ] 5. ExpenseItem.tsx
-- [ ] 6. ExpenseList.tsx
-- [ ] 7. ExpenseSummary.tsx
-- [ ] 8. CategoryChart.tsx
-- [ ] 9. ThemeToggle.tsx
-- [ ] 10. npm run dev & test
+## Steps:
+- [x] Initialize Git repo, commit all files
+- [x] Run project in browser (`npm run dev`)
+- [ ] Improve font & colors for readability (Poppins font, high contrast)
+  - Edit index.html (Google Fonts)
+  - Edit tailwind.config.js (fontFamily)
+  - Edit src/index.css (font & contrast classes)
+  - Edit src/App.tsx (light default)
+- [ ] Test in browser
+- [ ] Install GitHub CLI (`winget install --id GitHub.cli`)
+- [ ] `gh repo create "expense tracker_MERN" --public --push`
 
